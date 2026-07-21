@@ -1,0 +1,6 @@
+{
+  "_comment": "In-app update prompt control file. Edit + push to change what live apps show, no rebuild needed. Bump 'latest' to the version once it is LIVE on the store (players below it get a soft 'Update' banner). Set 'min' only for critical fixes (players below it get a forced, non-dismissible update). Versions are per-platform (iOS uses 1.0.x, Android 1.4.x).",
+  "ios":     { "latest": "1.0.6", "min": "1.0.0" },
+  "android": { "latest": "1.4.7", "min": "1.4.0" },
+  "note": "Fresh boards and smoother play are ready."
+}
