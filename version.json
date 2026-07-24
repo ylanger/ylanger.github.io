@@ -1,12 +1,12 @@
 {
-  "_comment": "In-app update prompt control file. Edit + push to change what live apps show, no rebuild needed. Bump 'latest' to the version once it is LIVE on the store (players below it get a soft 'Update' banner). Set 'min' only for critical fixes (players below it get a forced, non-dismissible update). Versions are per-platform (iOS uses 1.0.x, Android 1.4.x).",
+  "_comment": "In-app update prompt control. NOTE 2026-07-24: Android temporarily neutralized (min+latest=1.0.0) because build 46 misreports its version as 1.0 due to an R8/reflection bug - a real min would force-update everyone. Re-enable Android once build 47 fixes version reporting. iOS unaffected. Bump 'latest' to a version once LIVE (soft banner below it); set 'min' only for critical forced updates. Per-platform (iOS 1.0.x, Android 1.4.x).",
   "ios": {
     "latest": "1.0.6",
     "min": "1.0.0"
   },
   "android": {
-    "latest": "1.4.8",
-    "min": "1.4.0"
+    "latest": "1.0.0",
+    "min": "1.0.0"
   },
   "note": "Faster loading, safer progress, and a polished reward wheel."
 }
