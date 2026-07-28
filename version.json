@@ -1,12 +1,12 @@
 {
-  "_comment": "In-app update prompt control. NOTE 2026-07-24: Android temporarily neutralized (min+latest=1.0.0) because build 46 misreports its version as 1.0 due to an R8/reflection bug - a real min would force-update everyone. Re-enable Android once build 47 fixes version reporting. iOS unaffected. Bump 'latest' to a version once LIVE (soft banner below it); set 'min' only for critical forced updates. Per-platform (iOS 1.0.x, Android 1.4.x).",
+  "_comment": "In-app update prompt control. Bump 'latest' to a version once it is LIVE (soft banner for users below it); set 'min' only for a critical forced update. Per-platform (iOS 1.0.x, Android 1.4.x). Android build 46 misreports its version as 1.0 (R8 bug, fixed in 47) so keep android.min=1.0.0 to avoid force-looping those users; android.latest=1.4.9 gives them a soft nudge onto 47.",
   "ios": {
-    "latest": "1.0.6",
+    "latest": "1.0.8",
     "min": "1.0.0"
   },
   "android": {
-    "latest": "1.0.0",
+    "latest": "1.4.9",
     "min": "1.0.0"
   },
-  "note": "Faster loading, safer progress, and a polished reward wheel."
+  "note": "A smoother, more stable update. Breathe, match, bloom."
 }
