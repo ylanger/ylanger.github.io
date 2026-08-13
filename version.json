@@ -1,12 +1,12 @@
 {
   "_comment": "In-app update prompt control. Bump 'latest' to a version once it is LIVE (soft banner for users below it); set 'min' only for a critical forced update. Per-platform (iOS 1.0.x, Android 1.4.x). Android build 46 misreports its version as 1.0 (R8 bug, fixed in 47) so keep android.min=1.0.0 to avoid force-looping those users; android.latest=1.4.9 gives them a soft nudge onto 47.",
   "ios": {
-    "latest": "1.0.8",
+    "latest": "1.0.9",
     "min": "1.0.0"
   },
   "android": {
-    "latest": "1.4.9",
+    "latest": "1.4.10",
     "min": "1.0.0"
   },
-  "note": "A smoother, more stable update. Breathe, match, bloom."
+  "note": "Smoother play and your unlocked tile-backs now show on the board."
 }
